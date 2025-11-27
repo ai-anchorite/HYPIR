@@ -1,5 +1,5 @@
 base_model_type: sd2
-base_model_path: stabilityai/stable-diffusion-2-1-base
+base_model_path: Manojb/stable-diffusion-2-1-base
 model_t: 200
 coeff_t: 200
 lora_rank: 256
